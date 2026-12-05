@@ -1,23 +1,25 @@
-ZEHRA'S BIRYANI WEBSITE UPDATE — BLACK & GOLD ANIMATED VERSION
+ZEHRA’S BIRYANI — BLACK & GOLD WEBSITE PACKAGE
 
-Files:
-- index.html: mobile-friendly website with menu, WhatsApp ordering, launch promotion and animated directional scroll reveals
-- zehras-black-gold-logo.webp: supplied black-and-gold brand artwork
+FILES
+- index.html: updated responsive website with animated directional section reveals, menu and WhatsApp order form
+- zehras-black-gold-logo.webp: supplied original black-and-gold logo
+- og-zehras-biryani.jpg: 1200 × 630 link-preview image for WhatsApp/social sharing
+- favicon.png: matching ZB browser icon
 
-ANIMATION DETAILS
-- Header drops in from the top
-- Hero copy rises into view and hero image slowly zooms
-- Launch promotion slides down into view
-- Menu cards slide in from left and right
-- Order information and order form slide in from opposite sides
-- Section headings and footer rise into view
-- Animations respect the visitor's reduced-motion accessibility setting
-
-PUBLISH ON GITHUB PAGES
+PUBLISH
 1. Open https://github.com/terasynctech/zehras-biryani
-2. Upload index.html and zehras-black-gold-logo.webp to the main branch.
-3. Replace the old index.html when prompted, then commit the changes.
-4. Test https://terasynctech.github.io/zehras-biryani/ after Pages deploys.
+2. Choose Add file → Upload files.
+3. Extract this ZIP on your computer and upload the FOUR files above (not the containing folder) to the repository root.
+4. Replace the existing index.html and add/replace the image files.
+5. Commit changes to the main branch. GitHub Pages will publish the update after deployment.
+6. Open https://terasynctech.github.io/zehras-biryani/ and test on mobile.
 
-ORDERING NOTE
-The website form prepares a WhatsApp message and opens the selected contact. It does not store orders in a database or automatically confirm them. Confirm each order directly with the customer. Prices have not been invented.
+LINK PREVIEW
+The page metadata points to https://terasynctech.github.io/zehras-biryani/og-zehras-biryani.jpg. The preview image must be uploaded to the repository root. WhatsApp may cache an older preview for a while; test by sharing the URL in a fresh chat after deployment.
+
+ORDERING
+The form opens WhatsApp with the customer’s details prefilled. It does not store orders in a database and does not automatically confirm an order. Confirm availability, price, delivery charges and the order directly with the customer. No menu prices have been invented.
+
+CONTACTS
+7209126937
+7549126937
