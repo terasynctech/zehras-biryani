@@ -1,25 +1,35 @@
-ZEHRA’S BIRYANI — BLACK & GOLD WEBSITE PACKAGE
+ZEHRA'S BIRYANI — BLACK & GOLD WEBSITE (WHATSAPP FORM + LINK PREVIEW FIX)
 
-FILES
-- index.html: updated responsive website with animated directional section reveals, menu and WhatsApp order form
-- zehras-black-gold-logo.webp: supplied original black-and-gold logo
-- og-zehras-biryani.jpg: 1200 × 630 link-preview image for WhatsApp/social sharing
-- favicon.png: matching ZB browser icon
+UPLOAD THESE FILES TO THE ROOT OF THE EXISTING GITHUB REPOSITORY:
+- index.html
+- zehras-black-gold-logo.webp
+- favicon.png
+- zehras-biryani-whatsapp-preview.jpg
 
-PUBLISH
+The preview image is 1200 x 630 pixels. The page's Open Graph and Twitter metadata now point to this uniquely named image.
+
+PUBLISH STEPS
 1. Open https://github.com/terasynctech/zehras-biryani
-2. Choose Add file → Upload files.
-3. Extract this ZIP on your computer and upload the FOUR files above (not the containing folder) to the repository root.
-4. Replace the existing index.html and add/replace the image files.
-5. Commit changes to the main branch. GitHub Pages will publish the update after deployment.
-6. Open https://terasynctech.github.io/zehras-biryani/ and test on mobile.
+2. Click Add file > Upload files.
+3. Extract this ZIP on your computer.
+4. Upload the FOUR files listed above directly into the repository root (not inside a new folder).
+5. Replace the existing index.html when GitHub asks, then commit the changes to the main branch.
+6. Open the repository's Actions tab and wait for the Pages deployment to finish. If Pages is configured for branch deployment, check Settings > Pages and confirm the publishing source is the main branch and /(root).
+7. Test https://terasynctech.github.io/zehras-biryani/ in a private/incognito browser window.
+
+WHATSAPP ORDER FORM FIX
+- The form validates the required fields before continuing.
+- It now uses direct navigation to WhatsApp's send endpoint instead of window.open(), which avoids common popup-blocking problems.
+- The prepared message includes customer name, biryani, quantity, flat/house number, delivery address and additional instructions.
+- The selected number is either 7209126937 or 7549126937, with India's +91 country code.
+- Once WhatsApp opens, the customer must press Send. The restaurant must confirm availability, price and delivery.
 
 LINK PREVIEW
-The page metadata points to https://terasynctech.github.io/zehras-biryani/og-zehras-biryani.jpg. The preview image must be uploaded to the repository root. WhatsApp may cache an older preview for a while; test by sharing the URL in a fresh chat after deployment.
+- Open Graph and Twitter metadata point to zehras-biryani-whatsapp-preview.jpg.
+- The image must be uploaded beside index.html in the repository root.
+- After deployment, test the image URL directly:
+  https://terasynctech.github.io/zehras-biryani/zehras-biryani-whatsapp-preview.jpg
+- Social apps cache link previews. If WhatsApp still shows the old card, wait for its cache to refresh and test in a fresh chat. The preview will not update until the new files are actually published on GitHub Pages.
 
-ORDERING
-The form opens WhatsApp with the customer’s details prefilled. It does not store orders in a database and does not automatically confirm an order. Confirm availability, price, delivery charges and the order directly with the customer. No menu prices have been invented.
-
-CONTACTS
-7209126937
-7549126937
+IMPORTANT
+The site sends orders through WhatsApp; it does not save orders in a database. No food prices have been invented.

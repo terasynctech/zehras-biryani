@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="ZEHRA’S BIRYANI | Now Open">
 <meta property="og:url" content="https://terasynctech.github.io/zehras-biryani/">
-<meta property="og:image" content="https://terasynctech.github.io/zehras-biryani/og-zehras-biryani.jpg">
+<meta property="og:image" content="https://terasynctech.github.io/zehras-biryani/zehras-biryani-whatsapp-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Zehra’s Biryani black and gold logo — Chicken and Mutton Biryani">
@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ZEHRA’S BIRYANI | Now Open">
 <meta name="twitter:description" content="Chicken Biryani and Mutton Biryani. Order now.">
-<meta name="twitter:image" content="https://terasynctech.github.io/zehras-biryani/og-zehras-biryani.jpg">
+<meta name="twitter:image" content="https://terasynctech.github.io/zehras-biryani/zehras-biryani-whatsapp-preview.jpg">
 <title>Zehra's Biryani | Now Open</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -92,7 +92,7 @@
         <label>Additional instructions<textarea id="notes" name="notes" placeholder="Landmark, preferred time or other instructions"></textarea></label>
         <label>Send order to<select id="contact" name="contact"><option value="917209126937">7209126937</option><option value="917549126937">7549126937</option></select></label>
         <button class="btn" type="submit">Send Order on WhatsApp ↗</button>
-        <p class="form-note">This form sends your order details to WhatsApp for confirmation. Your order is not placed until Zehra's Biryani confirms it. Prices and delivery charges can be confirmed on WhatsApp.</p>
+        <p class="form-note">After you tap the button, WhatsApp should open with your complete order message ready. Please press Send in WhatsApp. Your order is confirmed only after Zehra's Biryani replies. Prices and delivery charges will be confirmed on WhatsApp.</p>
       </form>
     </div>
   </section>
@@ -109,19 +109,48 @@
 })();
 </script>
 <script>
-const itemSelect=document.getElementById('item');
-document.querySelectorAll('.quick-order').forEach(link=>link.addEventListener('click',()=>{itemSelect.value=link.dataset.item;}));
-document.getElementById('orderForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  const name=document.getElementById('customerName').value.trim();
-  const item=itemSelect.value;
-  const qty=document.getElementById('quantity').value;
-  const flat=document.getElementById('flat').value.trim();
-  const address=document.getElementById('address').value.trim();
-  const notes=document.getElementById('notes').value.trim();
-  const phone=document.getElementById('contact').value;
-  const message=`Hello Zehra's Biryani! I would like to place an order.\n\nName: ${name}\nItem: ${item}\nQuantity: ${qty} box(es)\nFlat/House: ${flat || 'Not provided'}\nDelivery address: ${address}\nAdditional instructions: ${notes || 'None'}\n\nPlease confirm availability, total price and delivery. Thank you!`;
-  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`,'_blank','noopener');
+// Order form: validate details, build a readable message, then navigate directly to WhatsApp.
+// Direct navigation avoids popup blockers and preserves the pre-filled text on mobile browsers.
+const orderForm = document.getElementById('orderForm');
+const itemSelect = document.getElementById('item');
+const orderButton = orderForm.querySelector('button[type="submit"]');
+
+document.querySelectorAll('.quick-order').forEach(link => {
+  link.addEventListener('click', () => {
+    itemSelect.value = link.dataset.item || '';
+  });
+});
+
+orderForm.addEventListener('submit', function (event) {
+  event.preventDefault();
+  if (!orderForm.reportValidity()) return;
+
+  const name = document.getElementById('customerName').value.trim();
+  const item = itemSelect.value;
+  const quantity = document.getElementById('quantity').value.trim();
+  const flat = document.getElementById('flat').value.trim();
+  const address = document.getElementById('address').value.trim();
+  const notes = document.getElementById('notes').value.trim();
+  const phone = document.getElementById('contact').value;
+
+  const message = [
+    "Hello Zehra's Biryani! I would like to place an order.",
+    '',
+    `Customer name: ${name}`,
+    `Biryani: ${item}`,
+    `Quantity: ${quantity} box(es)`,
+    `Flat / House number: ${flat || 'Not provided'}`,
+    `Delivery address: ${address}`,
+    `Additional instructions: ${notes || 'None'}`,
+    '',
+    'Please confirm availability, total price and delivery charges. Thank you!'
+  ].join('\n');
+
+  // WhatsApp expects the country code followed by the 10-digit mobile number.
+  const whatsappUrl = `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+  orderButton.disabled = true;
+  orderButton.textContent = 'Opening WhatsApp…';
+  window.location.assign(whatsappUrl);
 });
 </script>
 </body>
