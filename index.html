@@ -3,130 +3,115 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#17120d">
-<meta name="description" content="Zehra's Biryani is coming soon to Ranchi. Get ready for delicious chicken and mutton biryani.">
+<meta name="theme-color" content="#100d09">
+<meta name="description" content="Zehra's Biryani is now open. Enjoy Chicken Biryani and Mutton Biryani. Order by WhatsApp or phone.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Zehra's Biryani — Coming Soon">
-<meta property="og:description" content="A little wait. A lot of flavour. Chicken & Mutton Biryani, coming soon.">
-<meta property="og:image" content="https://terasynctech.github.io/royal-biryani-coming-soon/og-zehras-biryani.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Zehra's Biryani — Coming Soon">
-<meta name="twitter:description" content="A little wait. A lot of flavour. Chicken & Mutton Biryani, coming soon.">
-<meta name="twitter:image" content="https://terasynctech.github.io/royal-biryani-coming-soon/og-zehras-biryani.jpg">
-<title>Zehra's Biryani | Coming Soon</title>
-<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="Zehra's Biryani — Now Open">
+<meta property="og:description" content="Chicken Biryani and Mutton Biryani. Order now from Zehra's Biryani.">
+<title>Zehra's Biryani | Now Open</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#17120d;--deep:#21170f;--wine:#531e18;--gold:#d9ad62;--gold2:#f2d69a;--cream:#fff7e9;--muted:#d8c9b2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:"DM Sans",sans-serif;overflow:hidden}
-button,a{-webkit-tap-highlight-color:transparent}.stage{height:100svh;min-height:560px;position:relative;overflow:hidden;background:#160f0a}
-.stage:before{content:"";position:absolute;inset:-5%;background:
-radial-gradient(circle at 78% 48%,rgba(208,139,54,.17),transparent 33%),
-linear-gradient(110deg,rgba(14,10,7,.96) 0%,rgba(24,15,9,.88) 42%,rgba(23,13,8,.36) 100%);z-index:1;pointer-events:none}
-.slides,.slide{position:absolute;inset:0}.slide{opacity:0;visibility:hidden;transform:scale(1.04) translateX(3%);transition:opacity 1s ease,transform 1.3s cubic-bezier(.2,.7,.2,1),visibility 1s;overflow:hidden}
-.slide.active{opacity:1;visibility:visible;transform:scale(1) translateX(0);z-index:1}
-.slide-bg{position:absolute;inset:0;background-image:var(--bg);background-size:cover;background-position:center;transform:scale(1.09);transition:transform 8s ease}
-.slide.active .slide-bg{transform:scale(1)}
-.slide:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,10,6,.96) 0%,rgba(18,11,7,.84) 39%,rgba(18,11,7,.2) 100%),linear-gradient(0deg,rgba(12,8,5,.45),transparent 45%);z-index:0}
-.slide:nth-child(2):after,.slide:nth-child(4):after{background:linear-gradient(90deg,rgba(16,10,6,.94) 0%,rgba(18,11,7,.72) 42%,rgba(18,11,7,.16) 100%)}
-.slide-content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;padding:9vh 10vw;width:min(780px,75%);pointer-events:none}
-.slide-content>*{opacity:0;transform:translateY(25px)}.active .slide-content>*{animation:rise .8s forwards}.active .slide-content>*:nth-child(1){animation-delay:.1s}.active .slide-content>*:nth-child(2){animation-delay:.23s}.active .slide-content>*:nth-child(3){animation-delay:.36s}.active .slide-content>*:nth-child(4){animation-delay:.49s}.active .slide-content>*:nth-child(5){animation-delay:.62s}
-@keyframes rise{to{opacity:1;transform:translateY(0)}}
-.topbar{position:absolute;z-index:8;top:0;left:0;right:0;padding:26px 5.5vw;display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--cream)}
-.brand-mark{width:42px;height:42px;border:1px solid rgba(217,173,98,.8);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font:24px Georgia;box-shadow:0 0 25px #d9ad6220}
-.brand-title{font:600 20px "Playfair Display",serif;letter-spacing:.04em}.brand-sub{display:block;font-size:8px;letter-spacing:.29em;color:var(--gold);text-transform:uppercase;margin-top:2px}
-.top-note{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#f4e6cf;border-bottom:1px solid #d9ad6270;padding-bottom:7px}
-.kicker{font-size:10px;letter-spacing:.36em;text-transform:uppercase;color:var(--gold2);font-weight:700;margin:0 0 23px}
-h1,h2{font:600 clamp(58px,8.3vw,112px)/.99 "Playfair Display",serif;letter-spacing:-.045em;margin:0;color:var(--cream)}
-h1 em,h2 em{font-style:normal;color:var(--gold2)}
-.lead{font-size:clamp(14px,1.35vw,17px);line-height:1.85;color:#e5d7c3;max-width:480px;margin:25px 0 0}
-.ornament{display:flex;align-items:center;gap:13px;margin:27px 0 0;color:var(--gold);font-size:11px;letter-spacing:.23em;text-transform:uppercase}.ornament:before{content:"";height:1px;width:55px;background:var(--gold)}
-.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:34px;pointer-events:auto}
-.cta{display:inline-flex;align-items:center;gap:14px;padding:15px 21px;background:linear-gradient(135deg,#f0d08c,#c99448);color:#24170d;text-decoration:none;text-transform:uppercase;font-size:10px;font-weight:700;letter-spacing:.16em;border-radius:2px;box-shadow:0 12px 32px #0005;transition:.3s}
-.cta:hover{transform:translateY(-4px);box-shadow:0 18px 35px #0008}.ghost{background:#ffffff0b;border:1px solid #d9ad6280;color:var(--cream);box-shadow:none}
-.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.pill{padding:10px 14px;border:1px solid #e1bd7b70;background:#1b120b88;color:#f6e6c9;font-size:9px;letter-spacing:.15em;text-transform:uppercase;backdrop-filter:blur(8px)}
-.hero-stamp{position:absolute;z-index:3;right:9vw;bottom:11vh;width:126px;height:126px;border:1px solid #e8c783a8;border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--gold2);font:12px/1.55 "Playfair Display",serif;letter-spacing:.1em;transform:rotate(-12deg);background:#17100b55;backdrop-filter:blur(5px);box-shadow:0 0 0 8px #e8c78315,0 0 45px #0008}
-.hero-stamp b{display:block;font-size:24px;font-weight:500}
-.slide-count{position:absolute;z-index:8;bottom:30px;left:5.5vw;color:#e8d6b8;font-size:10px;letter-spacing:.2em}
-.slide-count strong{font-size:17px;color:var(--gold2);font-weight:500}
-.controls{position:absolute;z-index:8;bottom:24px;right:5.5vw;display:flex;align-items:center;gap:14px}
-.arrow{width:42px;height:42px;border:1px solid #d9ad6280;background:#17100b77;color:var(--gold2);font-size:20px;cursor:pointer;border-radius:50%;transition:.25s}.arrow:hover{background:var(--gold);color:#21170f}
-.dots{display:flex;gap:7px}.dot{width:22px;height:3px;background:#fff5;border:0;padding:0;cursor:pointer;transition:.3s}.dot.active{width:42px;background:var(--gold)}
-.progress{position:absolute;z-index:9;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),#fff0c2);box-shadow:0 0 12px #e7bd73}
-.whatsapp{position:absolute;z-index:8;right:5.5vw;top:29px;color:#f6e6c9;text-decoration:none;font-size:9px;letter-spacing:.14em;text-transform:uppercase;pointer-events:auto}.whatsapp span{color:var(--gold2);font-size:14px;margin-left:6px}
-.grain{position:absolute;inset:0;z-index:5;opacity:.11;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}
-.float-spice{position:absolute;z-index:2;right:19%;top:22%;font-size:26px;opacity:.5;filter:drop-shadow(0 8px 10px #000);animation:drift 7s ease-in-out infinite}.float-spice.two{right:13%;top:62%;font-size:18px;animation-delay:-3s}.float-spice.three{right:35%;top:13%;font-size:15px;animation-delay:-1.5s}
-@keyframes drift{0%,100%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(12px,-22px,0) rotate(18deg)}}
-.cursor-glow{position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#e2b45c16,transparent 68%);z-index:2;pointer-events:none;transform:translate(-50%,-50%)}
-@media(max-width:700px){.stage{min-height:600px}.topbar{padding:18px 20px}.brand-mark{width:36px;height:36px}.brand-title{font-size:17px}.top-note{display:none}.whatsapp{top:auto;bottom:24px;right:20px;font-size:8px}.slide-content{width:100%;padding:105px 27px 100px;justify-content:center}.slide:after{background:linear-gradient(90deg,rgba(16,10,6,.9),rgba(18,11,7,.53)),linear-gradient(0deg,rgba(12,8,5,.6),transparent 60%)}h1,h2{font-size:clamp(55px,14vw,82px)}.lead{max-width:390px;font-size:14px}.hero-stamp{width:83px;height:83px;right:24px;bottom:100px;font-size:8px}.hero-stamp b{font-size:17px}.controls{right:20px;bottom:20px;gap:8px}.arrow{width:35px;height:35px}.slide-count{left:20px;bottom:31px}.dots{gap:4px}.dot{width:12px}.dot.active{width:25px}.float-spice{right:12%;top:25%}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+:root{--red:#d9ad62;--red2:#f0cf8b;--deep:#100d09;--cream:#17130e;--gold:#e8c77e;--ink:#f8f0df;--muted:#c8b99d;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}a{-webkit-tap-highlight-color:transparent}.topbar{position:sticky;top:0;z-index:20;background:#100d09ed;backdrop-filter:blur(12px);border-bottom:1px solid #6e542c;display:flex;align-items:center;justify-content:space-between;padding:10px clamp(16px,5vw,68px);gap:20px}.brand img{display:block;width:min(310px,48vw);height:auto;max-height:118px;object-fit:contain}.nav{display:flex;gap:20px;align-items:center}.nav a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:700}.nav .nav-order{background:var(--red);color:#fff;padding:12px 18px;border-radius:30px}.hero{min-height:590px;position:relative;display:grid;align-items:center;overflow:hidden;background:#100d09;color:white}.hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,#090806f5 0%,#17120bdc 45%,#17120b66 100%),url('https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=2200&q=90') center/cover;transform:scale(1.02)}.hero-inner{position:relative;z-index:1;padding:85px clamp(22px,9vw,130px);max-width:850px}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.25em;text-transform:uppercase}.hero h1{font:700 clamp(48px,7vw,88px)/1.02 'Playfair Display',serif;margin:18px 0}.hero h1 em{color:var(--gold);font-style:normal}.hero p{max-width:570px;color:#eadfc9;line-height:1.8;font-size:17px}.btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:30px;background:var(--red2);color:#171009;text-decoration:none;font-weight:800;font-size:13px;border:2px solid var(--red2);cursor:pointer}.btn.alt{background:transparent;border-color:#f2d9c5;color:#fff}.launch{background:linear-gradient(115deg,#211b11,#17130e);padding:34px 20px;text-align:center;border-bottom:1px solid #6e542c}.launch .tag{display:inline-block;background:var(--red);color:#fff;border-radius:30px;padding:7px 15px;font-size:11px;font-weight:800;letter-spacing:.14em}.launch h2{font:700 clamp(27px,4vw,42px) 'Playfair Display',serif;color:var(--red);margin:12px 0 8px}.launch p{margin:0 auto;max-width:760px;line-height:1.7;color:#d5c6a9}.section{padding:72px clamp(18px,6vw,84px)}.section-head{text-align:center;max-width:700px;margin:0 auto 35px}.section-head .eyebrow{color:var(--red)}h2.section-title{font:700 clamp(34px,4.5vw,52px) 'Playfair Display',serif;margin:9px 0;color:var(--gold)}.section-head p{color:var(--muted);line-height:1.7}.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1050px;margin:auto}.food-card{background:#211b13;border-radius:20px;overflow:hidden;box-shadow:0 12px 35px #0008;border:1px solid #55452a}.food-card img{width:100%;height:260px;object-fit:cover;display:block}.food-info{padding:22px}.food-info h3{font:700 29px 'Playfair Display',serif;color:var(--gold);margin:0 0 8px}.food-info p{color:var(--muted);line-height:1.7;margin:0 0 17px}.food-info .btn{width:100%}.order-section{background:#17130e;border-top:1px solid #55452a}.order-wrap{max-width:950px;margin:auto;display:grid;grid-template-columns:.85fr 1.15fr;gap:35px;align-items:start}.order-copy{background:#090806;color:#fff;border:1px solid #6e542c;border-radius:20px;padding:28px}.order-copy h3{font:700 30px 'Playfair Display',serif;margin:0 0 12px;color:var(--gold)}.order-copy p{line-height:1.75;color:#e5d8bd}.phone-link{display:block;color:white;text-decoration:none;font-size:18px;font-weight:800;margin:13px 0}.order-form{display:grid;gap:13px}.order-form label{font-size:12px;font-weight:800;color:#e8d9bb}.order-form input,.order-form select,.order-form textarea{width:100%;padding:14px;border:1px solid #655332;border-radius:10px;background:#211b13;font:inherit;color:var(--ink);margin-top:6px}.order-form textarea{min-height:90px;resize:vertical}.form-note{font-size:12px;color:var(--muted);line-height:1.6}.order-form .btn{border:0;width:100%;font-size:14px}.footer{background:#090806;color:#f8f0df;text-align:center;padding:34px 18px}.footer strong{font:700 25px 'Playfair Display',serif;color:var(--gold)}.footer p{font-size:13px;line-height:1.8;color:#d5c6a9}.footer a{color:#fff}.sticky-order{display:none}
+
+/* Premium directional motion: vertical and horizontal reveals while scrolling */
+@keyframes heroRise{from{opacity:0;transform:translateY(42px)}to{opacity:1;transform:translateY(0)}}
+@keyframes heroZoom{from{transform:scale(1.13)}to{transform:scale(1.02)}}
+@keyframes dropIn{from{opacity:0;transform:translateY(-24px)}to{opacity:1;transform:translateY(0)}}
+.topbar{animation:dropIn .85s cubic-bezier(.2,.75,.25,1) both}
+.hero-bg{animation:heroZoom 12s ease-out both}
+.hero-inner>*{animation:heroRise .85s cubic-bezier(.2,.75,.25,1) both}
+.hero-inner>*:nth-child(1){animation-delay:.12s}.hero-inner>*:nth-child(2){animation-delay:.25s}.hero-inner>*:nth-child(3){animation-delay:.4s}.hero-inner>*:nth-child(4){animation-delay:.55s}
+.reveal{opacity:0;transform:translate3d(0,42px,0);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.75,.25,1);will-change:opacity,transform}
+.reveal.from-left{transform:translate3d(-72px,0,0)}
+.reveal.from-right{transform:translate3d(72px,0,0)}
+.reveal.from-top{transform:translate3d(0,-52px,0)}
+.reveal.from-bottom{transform:translate3d(0,52px,0)}
+.reveal.is-visible{opacity:1;transform:translate3d(0,0,0)}
+.food-card:nth-child(2){transition-delay:.14s}
+.launch{position:relative;overflow:hidden}
+.launch:before{content:"";position:absolute;top:0;left:-45%;width:35%;height:1px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);animation:goldSweep 5s ease-in-out infinite}
+@keyframes goldSweep{0%{transform:translateX(0);opacity:0}20%{opacity:1}75%{opacity:1}100%{transform:translateX(480%);opacity:0}}
+.btn{transition:transform .28s ease,box-shadow .28s ease,background .28s ease}
+.btn:hover{transform:translateY(-4px);box-shadow:0 12px 28px #d9ad6238}
+@media(prefers-reduced-motion:reduce){.topbar,.hero-bg,.hero-inner>*{animation:none!important}.reveal{opacity:1!important;transform:none!important;transition:none!important}.launch:before{animation:none!important}}
+@media(max-width:720px){.topbar{padding:8px 14px}.brand img{width:210px;max-height:80px}.nav{gap:10px}.nav a:not(.nav-order){display:none}.nav .nav-order{padding:10px 14px;font-size:12px}.hero{min-height:570px}.hero-inner{padding:75px 24px}.hero p{font-size:15px}.menu-grid{grid-template-columns:1fr;max-width:470px}.food-card img{height:230px}.section{padding:55px 18px}.order-wrap{grid-template-columns:1fr}.sticky-order{display:block;position:fixed;bottom:12px;left:12px;right:12px;z-index:30;text-align:center;box-shadow:0 7px 25px #0004}.footer{padding-bottom:80px}}
+@media(prefers-reduced-motion:no-preference){.food-card{transition:transform .25s,box-shadow .25s}.food-card:hover{transform:translateY(-5px);box-shadow:0 18px 42px #000a}}
 </style>
 </head>
 <body>
-<main class="stage" id="stage" aria-label="Zehra's Biryani coming soon animated presentation">
-<div class="progress" id="progress"></div><div class="grain"></div><div class="cursor-glow" id="glow"></div>
 <header class="topbar">
-<a class="brand" href="#" aria-label="Zehra's Biryani home"><span class="brand-mark">✦</span><span><span class="brand-title">ZEHRA'S BIRYANI</span><span class="brand-sub">A taste worth waiting for</span></span></a>
-<span class="top-note">A new biryani story begins</span>
+  <a class="brand" href="#home" aria-label="Zehra's Biryani home"><img src="zehras-black-gold-logo.webp" alt="Zehra's Biryani black-and-gold brand artwork"></a>
+  <nav class="nav" aria-label="Main navigation"><a href="#menu">Our Menu</a><a href="#order">Contact</a><a class="nav-order" href="#order">Order Now</a></nav>
 </header>
-<div class="slides">
-<section class="slide active" style="--bg:url('https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=2200&q=90')" aria-label="Zehra's Biryani coming soon">
-<div class="slide-bg"></div><div class="slide-content">
-<p class="kicker">Ranchi · Get ready</p>
-<h1>A little wait.<br><em>A lot of flavour.</em></h1>
-<p class="lead">Something delicious is on its way. Discover the joy of aromatic biryani, made for moments worth savouring.</p>
-<div class="ornament">Zehra's Biryani · Coming soon</div>
-<div class="actions"><a class="cta" href="https://wa.me/917549126937?text=Hello%20Zehra%27s%20Biryani%2C%20please%20notify%20me%20when%20you%20launch." target="_blank" rel="noopener">Notify me <span>↗</span></a><a class="cta ghost" href="#" data-next>Explore the menu <span>↓</span></a></div>
-</div><div class="hero-stamp"><span><b>✦</b>MADE WITH<br>LOVE & SPICE</span></div>
-</section>
-<section class="slide" style="--bg:url('https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=2200&q=90')" aria-label="Chicken biryani">
-<div class="slide-bg"></div><span class="float-spice">✦</span><span class="float-spice two">✧</span><div class="slide-content">
-<p class="kicker">The classic you crave</p><h2>Chicken<br><em>Biryani.</em></h2>
-<p class="lead">Fragrant long-grain rice, warming spices and tender chicken come together in a timeless favourite.</p>
-<div class="pills"><span class="pill">Aromatic rice</span><span class="pill">Chicken biryani</span><span class="pill">Made with care</span></div>
-<div class="ornament">A classic, made memorable</div>
-</div></section>
-<section class="slide" style="--bg:url('https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=2200&q=90')" aria-label="Mutton biryani">
-<div class="slide-bg"></div><span class="float-spice three">✧</span><div class="slide-content">
-<p class="kicker">For the true biryani lover</p><h2>Mutton<br><em>Biryani.</em></h2>
-<p class="lead">Deep, soulful flavour with fragrant rice and the comforting richness that makes every bite special.</p>
-<div class="pills"><span class="pill">Rich & satisfying</span><span class="pill">Mutton biryani</span><span class="pill">Worth the wait</span></div>
-<div class="ornament">A royal kind of comfort</div>
-</div></section>
-<section class="slide" style="--bg:url('https://images.unsplash.com/photo-1599043513900-ed6fe01d3833?auto=format&fit=crop&w=2200&q=90')" aria-label="Only biryani, made special">
-<div class="slide-bg"></div><div class="slide-content">
-<p class="kicker">Two favourites. One love.</p><h2>Only the<br><em>Biryani.</em></h2>
-<p class="lead">We're keeping it beautifully simple: chicken biryani and mutton biryani. Two favourites, prepared to make your cravings count.</p>
-<div class="pills"><span class="pill">Chicken</span><span class="pill">Mutton</span></div>
-<div class="ornament">The wait will be delicious</div>
-</div></section>
-<section class="slide" style="--bg:url('https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=2200&q=90')" aria-label="Coming soon">
-<div class="slide-bg"></div><div class="slide-content">
-<p class="kicker">The countdown to flavour begins</p><h2>Coming<br><em>Soon.</em></h2>
-<p class="lead">Zehra's Biryani is getting ready to serve Ranchi. Follow along and be among the first to know when we launch.</p>
-<div class="actions"><a class="cta" href="https://wa.me/917549126937?text=Hello%20Zehra%27s%20Biryani%2C%20notify%20me%20when%20you%20launch." target="_blank" rel="noopener">Get launch updates <span>↗</span></a></div>
-<div class="ornament">ZEHRA'S BIRYANI · RANCHI</div>
-</div><div class="hero-stamp"><span><b>✦</b>COMING<br>SOON</span></div>
-</section>
-</div>
-<div class="slide-count"><strong id="current">01</strong> <span style="opacity:.45">/ 05</span></div>
-<nav class="controls" aria-label="Slide controls"><div class="dots" id="dots"><button class="dot active" aria-label="Go to slide 1"></button><button class="dot" aria-label="Go to slide 2"></button><button class="dot" aria-label="Go to slide 3"></button><button class="dot" aria-label="Go to slide 4"></button><button class="dot" aria-label="Go to slide 5"></button></div><button class="arrow" id="prev" aria-label="Previous slide">‹</button><button class="arrow" id="next" aria-label="Next slide">›</button></nav>
-<a class="whatsapp" href="https://wa.me/917549126937" target="_blank" rel="noopener">WHATSAPP ENQUIRY <span>↗</span></a>
+<main id="home">
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+      <div class="eyebrow">Zehra's Biryani · Now Open</div>
+      <h1>A little taste<br><em>of happiness.</em></h1>
+      <p>Freshly prepared Chicken Biryani and Mutton Biryani, made for sharing and savouring. We are now accepting orders!</p>
+      <div class="btnrow"><a class="btn" href="#order">Order Biryani ↗</a><a class="btn alt" href="#menu">Explore Menu ↓</a></div>
+    </div>
+  </section>
+  <section class="launch reveal from-top" aria-label="Complimentary launch promotion">
+    <span class="tag">LAUNCH CELEBRATION</span>
+    <h2>🎉 A Complimentary Treat from Zehra's Biryani!</h2>
+    <p>Thank you for being part of our launch celebration. We hope you enjoy our Chicken Biryani! Now accepting orders for Chicken Biryani and Mutton Biryani. Your next biryani is just a call away!</p>
+  </section>
+  <section class="section" id="menu">
+    <div class="section-head reveal from-bottom"><div class="eyebrow">Made with love, served with flavour</div><h2 class="section-title">Our Biryani</h2><p>Choose your favourite and send your order directly to us on WhatsApp. For today's price and availability, please enquire.</p></div>
+    <div class="menu-grid">
+      <article class="food-card reveal from-left"><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=1000&q=85" alt="Chicken biryani served with fragrant rice" loading="lazy"><div class="food-info"><h3>Chicken Biryani</h3><p>Aromatic rice, warming spices and tender chicken in a much-loved classic.</p><a class="btn quick-order" data-item="Chicken Biryani" href="#order">Order Chicken Biryani</a></div></article>
+      <article class="food-card reveal from-right"><img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=1000&q=85" alt="Mutton biryani" loading="lazy"><div class="food-info"><h3>Mutton Biryani</h3><p>Rich, satisfying biryani with fragrant rice and deep, comforting flavour.</p><a class="btn quick-order" data-item="Mutton Biryani" href="#order">Order Mutton Biryani</a></div></article>
+    </div>
+  </section>
+  <section class="section order-section" id="order">
+    <div class="section-head reveal from-bottom"><div class="eyebrow">We'd love to serve you</div><h2 class="section-title">Place Your Order</h2><p>Fill in your details and tap Send Order on WhatsApp. Your order message will be prepared automatically.</p></div>
+    <div class="order-wrap">
+      <aside class="order-copy reveal from-left"><h3>Call or WhatsApp</h3><p>For orders and enquiries, contact Zehra's Biryani on either number.</p><a class="phone-link" href="tel:+917209126937">☎ 7209126937</a><a class="phone-link" href="tel:+917549126937">☎ 7549126937</a><p>Prefer WhatsApp? Choose your contact below and send your order details.</p><div class="btnrow"><a class="btn" href="https://wa.me/917209126937" target="_blank" rel="noopener">WhatsApp 1 ↗</a><a class="btn alt" href="https://wa.me/917549126937" target="_blank" rel="noopener">WhatsApp 2 ↗</a></div></aside>
+      <form class="order-form reveal from-right" id="orderForm">
+        <label>Your name<input id="customerName" name="name" autocomplete="name" placeholder="Enter your name" required></label>
+        <label>Choose biryani<select id="item" name="item" required><option value="">Select an item</option><option>Chicken Biryani</option><option>Mutton Biryani</option></select></label>
+        <label>Quantity (boxes)<input id="quantity" name="quantity" type="number" min="1" max="50" value="1" required></label>
+        <label>Flat / House number<input id="flat" name="flat" placeholder="Flat number (if applicable)"></label>
+        <label>Delivery address<input id="address" name="address" autocomplete="street-address" placeholder="Enter delivery address" required></label>
+        <label>Additional instructions<textarea id="notes" name="notes" placeholder="Landmark, preferred time or other instructions"></textarea></label>
+        <label>Send order to<select id="contact" name="contact"><option value="917209126937">7209126937</option><option value="917549126937">7549126937</option></select></label>
+        <button class="btn" type="submit">Send Order on WhatsApp ↗</button>
+        <p class="form-note">This form sends your order details to WhatsApp for confirmation. Your order is not placed until Zehra's Biryani confirms it. Prices and delivery charges can be confirmed on WhatsApp.</p>
+      </form>
+    </div>
+  </section>
 </main>
+<footer class="footer reveal from-bottom"><strong>ZEHRA'S BIRYANI</strong><p>Chicken Biryani · Mutton Biryani<br>Orders & Enquiry: <a href="tel:+917209126937">7209126937</a> | <a href="tel:+917549126937">7549126937</a><br>Made with love, served with flavour.</p></footer>
+<a class="btn sticky-order" href="#order">Order Now · WhatsApp</a>
 <script>
-(()=>{const slides=[...document.querySelectorAll('.slide')],dots=[...document.querySelectorAll('.dot')],progress=document.getElementById('progress'),current=document.getElementById('current'),stage=document.getElementById('stage'),glow=document.getElementById('glow');let index=0,start=Date.now(),hold=6500,raf=0,paused=false;
-function show(n){index=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle('active',i===index));dots.forEach((d,i)=>d.classList.toggle('active',i===index));current.textContent=String(index+1).padStart(2,'0');start=Date.now();progress.style.width='0%'}
-function frame(){if(!paused&&!matchMedia('(prefers-reduced-motion: reduce)').matches){let p=Math.min(100,(Date.now()-start)/hold*100);progress.style.width=p+'%';if(p>=100)show(index+1)}raf=requestAnimationFrame(frame)}
-document.getElementById('next').addEventListener('click',()=>show(index+1));document.getElementById('prev').addEventListener('click',()=>show(index-1));dots.forEach((d,i)=>d.addEventListener('click',()=>show(i)));document.querySelector('[data-next]').addEventListener('click',e=>{e.preventDefault();show(1)});
-document.addEventListener('visibilitychange',()=>{paused=document.hidden;start=Date.now()});document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)});
-let x=0;stage.addEventListener('touchstart',e=>x=e.touches[0].clientX,{passive:true});stage.addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>50)show(index+(dx<0?1:-1))},{passive:true});
-stage.addEventListener('mousemove',e=>{glow.style.left=e.offsetX+'px';glow.style.top=e.offsetY+'px'});stage.addEventListener('mouseleave',()=>{glow.style.left='50%';glow.style.top='50%'});
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)frame();
+// Reveal each section from alternating directions as it enters the viewport.
+(()=>{
+ const items=document.querySelectorAll('.reveal');
+ if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){items.forEach(el=>el.classList.add('is-visible'));return;}
+ const observer=new IntersectionObserver((entries,obs)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');obs.unobserve(entry.target);}})},{threshold:.14,rootMargin:'0px 0px -45px 0px'});
+ items.forEach(el=>observer.observe(el));
 })();
 </script>
-</body></html>
+<script>
+const itemSelect=document.getElementById('item');
+document.querySelectorAll('.quick-order').forEach(link=>link.addEventListener('click',()=>{itemSelect.value=link.dataset.item;}));
+document.getElementById('orderForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const name=document.getElementById('customerName').value.trim();
+  const item=itemSelect.value;
+  const qty=document.getElementById('quantity').value;
+  const flat=document.getElementById('flat').value.trim();
+  const address=document.getElementById('address').value.trim();
+  const notes=document.getElementById('notes').value.trim();
+  const phone=document.getElementById('contact').value;
+  const message=`Hello Zehra's Biryani! I would like to place an order.\n\nName: ${name}\nItem: ${item}\nQuantity: ${qty} box(es)\nFlat/House: ${flat || 'Not provided'}\nDelivery address: ${address}\nAdditional instructions: ${notes || 'None'}\n\nPlease confirm availability, total price and delivery. Thank you!`;
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`,'_blank','noopener');
+});
+</script>
+</body>
+</html>

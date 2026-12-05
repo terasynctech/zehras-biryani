@@ -1,25 +1,23 @@
-ZEHRA'S BIRYANI — COMING SOON WEBSITE
-====================================
+ZEHRA'S BIRYANI WEBSITE UPDATE — BLACK & GOLD ANIMATED VERSION
 
-This is a responsive, animated, five-slide coming-soon website.
-Features:
-- Automatic animated image slider with manual arrows and slide indicators
-- Smooth transitions, image zoom, floating decorative effects and cursor glow
-- Mobile swipe support and keyboard navigation
-- Chicken and mutton biryani-only branding
-- WhatsApp launch notification link
-- Open Graph / social sharing preview metadata
-- No music button or audio files required
+Files:
+- index.html: mobile-friendly website with menu, WhatsApp ordering, launch promotion and animated directional scroll reveals
+- zehras-black-gold-logo.webp: supplied black-and-gold brand artwork
 
-DEPLOYMENT
-1. Extract this ZIP.
-2. Upload index.html and assets folder to the root of the GitHub repository.
-3. Enable GitHub Pages from Settings > Pages > Deploy from a branch > main > /(root).
-4. Social preview image is og-zehras-biryani.jpg in the repository root.
-5. After publishing, social platforms may cache previews; use their link debugger/refresh tool if an old preview remains.
+ANIMATION DETAILS
+- Header drops in from the top
+- Hero copy rises into view and hero image slowly zooms
+- Launch promotion slides down into view
+- Menu cards slide in from left and right
+- Order information and order form slide in from opposite sides
+- Section headings and footer rise into view
+- Animations respect the visitor's reduced-motion accessibility setting
 
-EDIT BEFORE PUBLIC LAUNCH
-- WhatsApp number currently preserved from the previous Royal Biryani page: 7549126937.
-- Location wording currently preserved as Ranchi.
-- Replace either if the client gives different details.
-- Background food photos are loaded from Unsplash; internet access is required to display them.
+PUBLISH ON GITHUB PAGES
+1. Open https://github.com/terasynctech/zehras-biryani
+2. Upload index.html and zehras-black-gold-logo.webp to the main branch.
+3. Replace the old index.html when prompted, then commit the changes.
+4. Test https://terasynctech.github.io/zehras-biryani/ after Pages deploys.
+
+ORDERING NOTE
+The website form prepares a WhatsApp message and opens the selected contact. It does not store orders in a database or automatically confirm them. Confirm each order directly with the customer. Prices have not been invented.
