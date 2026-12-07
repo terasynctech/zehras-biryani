@@ -38,8 +38,9 @@ The site sends orders through WhatsApp; it does not save orders in a database. N
 UPDATE NOTES - DECEMBER 2026
 - Added enhanced premium homepage and menu-card animations with reduced-motion accessibility.
 - Added Chicken Biryani ₹230 and Mutton Biryani ₹280 pricing.
-- Added automatic order subtotal, flat ₹50 delivery charge per order, and grand total.
-- WhatsApp order text includes item, quantity, unit price, food subtotal, delivery charge, and grand total.
+- Updated delivery pricing to FREE temporarily (₹0 delivery charge).
+- Grand total now equals the food subtotal; no delivery fee is added.
+- WhatsApp order text clearly states: Delivery charge: FREE (limited-time offer).
 - Added the supplied UPI QR image unchanged as zehra-upi-qr.webp. UPI ID displayed: 7549126937@pthdfc.
 - Existing logo, favicon, social preview images, contact numbers, and food photos are retained.
 
